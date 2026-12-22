@@ -1,0 +1,27 @@
+﻿# Created by venv; see https://docs.python.org/3/library/venv.html
+# Environnement virtuel Python
+.venv/
+venv/
+
+# Fichiers gÃ©nÃ©rÃ©s par Python et les outils de test
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+.scannerwork/
+
+# Secrets et configuration locale : jamais dans le dÃ©pÃ´t
+.env
+
+# DÃ©pendances JavaScript (ateliers web)
+node_modules/
+dist/
+
+# Fichiers des systÃ¨mes d'exploitation
+.DS_Store
+Thumbs.db
+
+.venv/
