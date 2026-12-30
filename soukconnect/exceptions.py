@@ -25,6 +25,10 @@ class QuantiteInvalide(ErreurSoukConnect):
     """Une quantité doit être un entier strictement positif."""
 
 
+class PaiementRefuse(ErreurSoukConnect):
+    """La banque ou une règle de plafond refuse le paiement."""
+
+
 class PanierVide(ErreurSoukConnect):
     """On ne peut pas commander un panier vide."""
 
