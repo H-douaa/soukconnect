@@ -5,6 +5,7 @@
   {"question": "Livrez-vous à l'étranger ?", "source": "livraison.md › Livraison à l'étranger"},
   {"question": "Puis-je retourner un tapis sur mesure ?", "source": "retours.md › Articles qui ne peuvent pas être retournés"},
   {"question": "Combien de jours ai-je pour renvoyer un article ?", "source": "retours.md › Retourner un article"},
+  {"question": "Puis-je retourner un tapis ?", "source": "retours.md › Retourner un article"},
   {"question": "Quel est le délai de remboursement ?", "source": "retours.md › Remboursement"},
   {"question": "Mon tajine est arrivé cassé, que faire ?", "source": "retours.md › Article abîmé à la réception"},
   {"question": "Puis-je payer en espèces à la livraison ?", "source": "paiement.md › Moyens de paiement acceptés"},

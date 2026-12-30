@@ -44,6 +44,12 @@ def test_une_question_couverte_obtient_une_reponse_sourcee(assistant):
     assert "jamais conservé" in reponse.texte
 
 
+def test_la_reponse_sur_les_retours_signale_l_exception_du_sur_mesure(assistant):
+    reponse = assistant.repondre("Puis-je retourner un tapis ?")
+    assert "7 jours" in reponse.texte
+    assert "sur mesure" in reponse.texte
+
+
 def test_une_question_hors_sujet_est_refusee(assistant):
     reponse = assistant.repondre("Quelle est la capitale du Japon ?")
     assert reponse.texte == REPONSE_INCONNUE
