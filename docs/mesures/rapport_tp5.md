@@ -1,6 +1,7 @@
 # Rapport de mesures · TP5
 
 Prof: Mouhsine Lakhdissi, NOM Prénom :Habraoui Douaa · Date : 30/12/2026 · Machine : processeur Intel Core i5-8350U (1,70 GHz), mémoire 8Go, Python 3.14.6
+
 ## 1. Prédictions (écrites AVANT de lancer le script, IA éteinte)
 
 | Opération | Complexité prédite | Temps prédit pour n = 100 000 si n = 1 000 prend 1 unité |
@@ -8,8 +9,9 @@ Prof: Mouhsine Lakhdissi, NOM Prénom :Habraoui Douaa · Date : 30/12/2026 · Ma
 | Filtre linéaire d'une fourchette de prix | O(n) | 100 unités |
 | Recherche dans l'arbre binaire (prix aléatoires) | O(log n) | environ 1,67 unité |
 | Liste triée + bisect | O(log n) | environ 1,67 unité |
-| Construction de l'arbre avec des prix déjà triés | O(n) | doubler n multiplie le temps par 2
- |Remarque : ce tableau a été rempli après le lancement des mesures.
+| Construction de l'arbre avec des prix déjà triés | O(n) | doubler n multiplie le temps par 2 |
+
+Remarque : ce tableau a été rempli après le lancement des mesures.
 
 ## 2. Mesures
 
