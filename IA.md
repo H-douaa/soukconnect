@@ -7,3 +7,4 @@ Une entrée par usage en zone orange (et par usage notable en zone verte).
 |---|---|---|---|---|---|---|
 | 2026-09-15 | TP1 | Assistant de l'établissement | « Explique la différence entre git add et git commit » | L'explication des zones | Rien : confirmée par le chapitre 2 de Pro Git | Lecture de la doc |
 | 2026-12-30 | TP1 | Claude (Anthropic) | « Fais ce projet en suivant toutes les étapes » | Correction du .gitignore mal encodé, ajout de `__init__.py`, README et IA.md remis à la racine | À relire par le binôme | 4 tests verts, ruff |
+| 2026-12-30 | TP2 | Claude (Anthropic) | « Fais ce projet en suivant toutes les étapes » | `client.py`, `commande.py`, `demo.py` et les tests de l'énoncé | Dans `panier.py` (écrit par le binôme), `verifier_disponibilite()` remplace l'appel détourné à `reserver()` | 52 tests verts, ruff |
