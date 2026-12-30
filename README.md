@@ -45,6 +45,6 @@ IA.md          journal d'utilisation de l'IA
 - [x] TP3 · Héritage et interfaces
 - [ ] TP4 · Structures linéaires (code terminé, prédictions à écrire)
 - [ ] TP5 · Arbres et complexité (code terminé, prédictions et rapport à écrire)
-- [ ] TP6 · Tests et qualité
+- [ ] TP6 · Tests et qualité (kata TDD et analyse SonarQube à faire)
 - [ ] TP7 · Travail collaboratif
 - [ ] TP8 · API web et volet IA
